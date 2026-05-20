@@ -1,0 +1,1 @@
+console.log("Verissimo's Cafe carregado com sucesso!");
